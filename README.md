@@ -2,35 +2,39 @@
 
 **Full-Stack & AI Integration Engineer**
 
-I build web products, business integrations and practical AI tools — from APIs and data workflows to RAG systems and local LLM applications.
+I build web products, business integrations and practical AI tools — from APIs and internal services to RAG systems and local LLM applications.
 
-### Currently building
+## What I work with
 
-**Demiurge Assistant** — a local-first AI knowledge system for evolving fictional worlds, with structured extraction, human review, RAG and persistent relationships between entities.
-
-### Core stack
-
-**Backend:** Python · FastAPI · PHP · SQL
-
-**Frontend:** TypeScript · JavaScript · React
-
-**AI:** RAG · Local LLMs · FAISS · Qdrant · pgvector
-
+**Backend:** Python · FastAPI · PHP · SQL  
+**Frontend:** TypeScript · JavaScript · React  
+**AI:** RAG · local LLMs · FAISS · Qdrant · pgvector  
 **Infrastructure:** PostgreSQL · Redis · Docker · GitHub Actions
 
-### Selected projects
+## Current focus
 
-* 🧠 **Demiurge Assistant** — local-first LLM knowledge and worldbuilding platform
-* 🔎 **Archive Assistant** — RAG Telegram assistant with source references and local models
-* 🏠 **Recommendation Engine API** — semantic search with FastAPI, Qdrant and Redis
-* 🧩 **CRM Integration Architecture** — API and integration architecture showcase
-* ☢️ **Anomaly Zone** — procedural browser mini-game designed for Foundry VTT
+### 🧠 [Demiurge Assistant](https://github.com/theDAREK497/demiurge-assistant)
 
-### About me
+A local-first knowledge system for evolving fictional worlds and tabletop campaigns.
 
-I have around 6 years of commercial development and QA experience, including backend development, API integrations, SQL optimisation, internal business systems and e-commerce.
+The project explores a problem I find especially interesting: how an LLM can work with a persistent world without silently turning every generated statement into canon. New entities, relationships and extracted facts can be proposed first and reviewed by a human before they are written back to the knowledge base.
 
-I also build and launch independent products, including web, Telegram and Android applications.
+**Stack:** Python, FastAPI, PostgreSQL/pgvector, SQLite, React/Vite, local OpenAI-compatible LLMs.
 
-🌐 [Portfolio](https://thedarek497.github.io/portfolio/)
-💼 [LinkedIn](https://linkedin.com/in/thedarek497)
+## Selected projects
+
+- 🔎 **[Archive Assistant](https://github.com/theDAREK497/archive-assistant-bot)** — RAG Telegram assistant with FAISS, local LLMs and source references.
+- 🏠 **[Recommendation Engine API](https://github.com/theDAREK497/recommendation-engine-api)** — semantic real-estate search with FastAPI, Qdrant, Redis and Prometheus.
+- 🧩 **[CRM Integration Architecture](https://github.com/theDAREK497/crm-integration-architecture)** — compact architecture showcase with C4 diagrams, FastAPI and Docker.
+- ☢️ **[Anomaly Zone](https://github.com/theDAREK497/ANOMALY-ZONE-mini-game)** — procedural browser mini-game and Foundry VTT module.
+- 📊 **[E-commerce Conversion Analysis](https://github.com/theDAREK497/ecommerce-conversion-analysis)** — Python/Streamlit analytics showcase.
+- 🔄 **[Data Pipeline CI/CD](https://github.com/theDAREK497/data-pipeline-ci-cd)** — containerized CSV processing pipeline automated with GitHub Actions.
+
+## About me
+
+I have around 6 years of commercial development and QA experience across backend development, API integrations, SQL optimisation, e-commerce and internal business systems.
+
+Alongside commercial work, I build and launch independent products across web, Telegram and Android.
+
+🌐 **Portfolio:** https://thedarek497.github.io/portfolio/  
+💼 **LinkedIn:** https://linkedin.com/in/thedarek497
