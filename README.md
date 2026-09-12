@@ -11,8 +11,11 @@ I build web products, business integrations and practical AI tools — from APIs
 ### Core stack
 
 **Backend:** Python · FastAPI · PHP · SQL
+
 **Frontend:** TypeScript · JavaScript · React
+
 **AI:** RAG · Local LLMs · FAISS · Qdrant · pgvector
+
 **Infrastructure:** PostgreSQL · Redis · Docker · GitHub Actions
 
 ### Selected projects
