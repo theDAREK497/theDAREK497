@@ -26,7 +26,7 @@ The project explores a problem I find especially interesting: how an LLM can wor
 - 🔎 **[Archive Assistant](https://github.com/theDAREK497/archive-assistant-bot)** — RAG Telegram assistant with FAISS, local LLMs and source references.
 - 🏠 **[Recommendation Engine API](https://github.com/theDAREK497/recommendation-engine-api)** — semantic real-estate search with FastAPI, Qdrant, Redis and Prometheus.
 - 🧩 **[CRM Integration Architecture](https://github.com/theDAREK497/crm-integration-architecture)** — compact architecture showcase with C4 diagrams, FastAPI and Docker.
-- ☢️ **[Anomaly Zone](https://github.com/theDAREK497/ANOMALY-ZONE-mini-game)** — procedural browser mini-game and Foundry VTT module.
+- ☢️ **[Anomaly Zone](https://github.com/theDAREK497/anomaly-zone)** — standalone procedural multiplayer mini-game with deterministic generation and WebSocket-based GM/player sessions.
 - 📊 **[E-commerce Conversion Analysis](https://github.com/theDAREK497/ecommerce-conversion-analysis)** — Python/Streamlit analytics showcase.
 - 🔄 **[Data Pipeline CI/CD](https://github.com/theDAREK497/data-pipeline-ci-cd)** — containerized CSV processing pipeline automated with GitHub Actions.
 
