@@ -29,6 +29,7 @@ The project explores a problem I find especially interesting: how an LLM can wor
 - ☢️ **[Anomaly Zone](https://github.com/theDAREK497/anomaly-zone)** — standalone procedural multiplayer mini-game with deterministic generation and WebSocket-based GM/player sessions.
 - 📊 **[E-commerce Conversion Analysis](https://github.com/theDAREK497/ecommerce-conversion-analysis)** — Python/Streamlit analytics showcase.
 - 🔄 **[Data Pipeline CI/CD](https://github.com/theDAREK497/data-pipeline-ci-cd)** — containerized CSV processing pipeline automated with GitHub Actions.
+- 🚀 **[AstroCode](https://astrocode-app.ru/)** — independently launched subscription product across web, Telegram and Android with payments and account access.
 
 ## About me
 
