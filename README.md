@@ -9,7 +9,7 @@
   alt="Typing animation"
 />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://thedarek497.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge)](https://darek.dixtalescat.ru/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thedarek497)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilion9871@gmail.com)
 
@@ -48,7 +48,7 @@ Instead of letting an LLM silently rewrite the knowledge base, Demiurge separate
 
 **Stack:** Python · FastAPI · PostgreSQL · pgvector · SQLite · React · RAG · Local LLMs
 
-[Repository →](https://github.com/theDAREK497/demiurge-assistant) · [Portfolio case study →](https://thedarek497.github.io/portfolio/demiurge-ai-chat.html)
+[Repository →](https://github.com/theDAREK497/demiurge-assistant) · [Portfolio case study →](https://darek.dixtalescat.ru/demiurge-ai-chat.html)
 
 ---
 
@@ -161,7 +161,7 @@ I’m open to **remote international opportunities** in:
 
 ### Let’s connect
 
-[Portfolio](https://thedarek497.github.io/portfolio/) ·
+[Portfolio](https://darek.dixtalescat.ru/) ·
 [LinkedIn](https://linkedin.com/in/thedarek497) ·
 [GitHub](https://github.com/theDAREK497)
 
